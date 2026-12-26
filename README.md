@@ -29,7 +29,7 @@ Every numerical decision, guardrail check, and allocation is computed determinis
 | --- | --- |
 | **Event** | HackerRank Orchestrate — December 2026 |
 | **Challenge** | *Are the Campaigns Working?* |
-| **Result** | **Rank 2761** |
+| **Result** | **Rank 2316** |
 | **Repository** | [github.com/misbba/ai-campaign-decision-agent](https://github.com/misbba/ai-campaign-decision-agent) |
 
 The solution was developed and executed in **offline deterministic mode** (`0` live LLM API calls), pairing strict temporal SQLite resolution and deterministic constraint optimization with an independent verification suite.
