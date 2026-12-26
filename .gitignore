@@ -1,0 +1,39 @@
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Challenge datasets, private evaluation outputs, traces & submission archives
+dataset/
+*.sqlite
+*.sqlite3
+output.csv
+*.zip
+log.txt
+agent-trace/
+cache/
+evaluation/traces/
+evaluation/evaluation.md
+evaluation/usage_report.md
+
+# IDE & OS artifacts
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
