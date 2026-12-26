@@ -3,7 +3,7 @@
 **Deterministic, evidence-grounded marketing budget allocation, A/B comparison, and independent evaluation engine.**
 
 [![Python](https://img.shields.io/badge/Python-3.13%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Hackathon](https://img.shields.io/badge/HackerRank_Orchestrate-Dec_2026_%7C_Rank_2761-00EA64?logo=hackerrank&logoColor=white)](https://github.com/misbba/ai-campaign-decision-agent)
+[![Hackathon](https://img.shields.io/badge/HackerRank_Orchestrate-Dec_2026_%7C_Rank_2316-00EA64?logo=hackerrank&logoColor=white)](https://github.com/misbba/ai-campaign-decision-agent)
 [![Execution Mode](https://img.shields.io/badge/Mode-Offline_Deterministic-4B5563)](#evaluation)
 
 > **Public Repository Scope:** In compliance with competition rules, original challenge datasets, private test cases, generated submission outputs (`output.csv`, archives), API secrets, and per-case evaluation traces are excluded from this repository. All reusable agent modules, tools, evaluator logic, configuration templates, and self-contained synthetic tests are included.
